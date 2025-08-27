@@ -1,4 +1,12 @@
 @import "tailwindcss";
+<<<<<<< HEAD
 ::-webkit-scrollbar{
     @apply hidden
+=======
+@media (max-width:740px) {
+    .active p{
+        @apply: text-white bg-primary
+    }
+    
+>>>>>>> bd5e746 (add fronted)
 }
